@@ -38,7 +38,6 @@ Backend, bots, and the infrastructure under them.
 <b>Now building</b>
 
 - [VoteFlow](https://github.com/BazZziliuS/VoteFlow) <sub>66 commits in 2 weeks</sub><br><sub>Automatic voting on monitoring sites (ratings) for game servers in order to automate the receipt of a reward for voting.</sub>
-- [cloudea-blog](https://github.com/BazZziliuS/cloudea-blog) <sub>7 commits in 2 weeks</sub><br><sub>A modern blog and documentation platform.</sub>
 
 </td><td valign="top" width="50%">
 
