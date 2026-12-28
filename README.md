@@ -37,7 +37,8 @@ Backend, bots, and the infrastructure under them.
 
 <b>Now building</b>
 
-- [WirelessLogistics](https://github.com/BazZziliuS/WirelessLogistics) <sub>20 commits in 2 weeks</sub>
+- [Camback](https://github.com/BazZziliuS/Camback) <sub>3 commits in 2 weeks</sub>
+- [WirelessLogistics](https://github.com/BazZziliuS/WirelessLogistics) <sub>4 commits in 2 weeks</sub>
 - [VoteFlow](https://github.com/BazZziliuS/VoteFlow) <sub>2 commits in 2 weeks</sub><br><sub>Automatic voting on monitoring sites (ratings) for game servers in order to automate the receipt of a reward for voting.</sub>
 
 </td><td valign="top" width="50%">
