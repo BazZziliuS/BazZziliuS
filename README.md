@@ -37,8 +37,8 @@ Backend, bots, and the infrastructure under them.
 
 <b>Now building</b>
 
+- [WirelessLogistics](https://github.com/BazZziliuS/WirelessLogistics) <sub>5 commits in 2 weeks</sub>
 - [Camback](https://github.com/BazZziliuS/Camback) <sub>3 commits in 2 weeks</sub>
-- [WirelessLogistics](https://github.com/BazZziliuS/WirelessLogistics) <sub>4 commits in 2 weeks</sub>
 
 </td><td valign="top" width="50%">
 
